@@ -1,0 +1,7 @@
+[2026-01-27 23:34:48] INFO  com.revhire.service.AuthService - Too many attempts. Account locked.
+[2026-01-27 23:34:49] INFO  com.revhire.service.AuthService - Login successful. Welcome, Emp!
+[2026-01-27 23:38:56] INFO  com.revhire.service.AuthService - Too many attempts. Account locked.
+[2026-01-27 23:38:57] INFO  com.revhire.service.AuthService - Login successful. Welcome, Emp!
+[2026-01-27 23:45:53] INFO  com.revhire.service.AuthService - Too many attempts. Account locked.
+[2026-01-27 23:45:54] INFO  com.revhire.service.AuthService - Login successful. Welcome, Emp!
+[2026-01-28 05:50:12] INFO  com.revhire.service.AuthService - Too many attempts. Account locked.
